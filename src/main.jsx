@@ -8,6 +8,7 @@ const projects = [
     category: 'FULL-STACK / MANUFACTURING',
     title: 'Product configurator',
     description: 'Took a product configurator, gave it a redesign, and brought it to the web with React.',
+    image: `${import.meta.env.BASE_URL}dark-app.png`,
     tags: ['React', 'Web UI', 'ERP'],
     icon: '◇',
   },
@@ -127,7 +128,7 @@ function App() {
           </article>
 
           <div className="projects-heading"><div><span className="mini-label">THERE’S MORE</span><h3>A few other projects<span>.</span></h3></div><p>Different problems, different tools, lots of learning.</p></div>
-          <div className="project-grid">{projects.map((project) => <article className="project-card" key={project.number}><div className="card-top"><span className="project-icon" aria-hidden="true">{project.icon}</span><span className="card-number">{project.number} / {String(projects.length).padStart(2, '0')}</span></div><div className="card-category">{project.category}</div><h4>{project.title}</h4><p>{project.description}</p><div className="tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></article>)}</div>
+          <div className="project-grid">{projects.map((project) => <article className="project-card" key={project.number}><div className="card-top"><span className="project-icon" aria-hidden="true">{project.icon}</span><span className="card-number">{project.number} / {String(projects.length).padStart(2, '0')}</span></div><div className="card-category">{project.category}</div><h4>{project.title}</h4><p>{project.description}</p>{project.image && (<p><img src={project.image} alt={project.title} /></p>)}<div className="tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></article>)}</div>
           <p className="work-note"><span>↳</span> These work projects were built for internal teams.</p>
           <article className="game-card game-secondary">
             <div className="game-copy"><div className="project-type"><span>✦</span> SOMETHING A LITTLE DIFFERENT <i /> FRONTEND CONTRIBUTION</div><h3>Globalcade<br />Simulator<span>.</span></h3><p>I’ve also helped with the Angular frontend for Globalcade Simulator, a third-party multiplayer simulator game. It’s a fun change of pace from ERP systems!</p><div className="tags"><span>Angular</span><span>Frontend</span><span>Multiplayer</span></div><a href="https://www.globalcadesim.com" target="_blank" rel="noreferrer" className="game-link">Check it out <Arrow diagonal /></a></div>
