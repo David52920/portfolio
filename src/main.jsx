@@ -69,7 +69,7 @@ const projects = [
   },
 ]
 
-const skills = ['React', 'TypeScript', 'C#', 'Python', 'UniBasic', 'UniObjects', 'Azure Functions', 'SQL', 'Angular', 'REST APIs', 'Android', 'Oracle Fusion']
+const skills = ['React', 'TypeScript', 'C#', '.NET', 'Entity Framework', 'Python', 'UniBasic', 'UniObjects', 'Azure Functions', 'SQL', 'Angular', 'REST APIs', 'Android', 'Oracle Fusion']
 
 function Arrow({ diagonal = false }) {
   return <span aria-hidden="true">{diagonal ? '↗' : '→'}</span>
@@ -94,7 +94,7 @@ function App() {
           <div className="hero-copy">
             <div className="overline"><span className="status-dot" /> HELLO, I’M DAVID REES <span className="slash">//</span> FULL-STACK DEVELOPER</div>
             <h1>Building useful software<br /><span>from front to back.</span></h1>
-            <p>I’m a full-stack developer who enjoys connecting the dots—from React apps and ERP systems to mobile tools, data pipelines, and the occasional game.</p>
+            <p>I’m a full-stack developer who enjoys connecting the dots—from React apps and .NET backends to ERP systems, mobile tools, data pipelines, and the occasional game.</p>
             <div className="hero-actions"><a className="button primary" href="#work">See my projects <Arrow /></a><a className="button secondary" href="#contact">Say hello <Arrow diagonal /></a></div>
             <div className="hero-location"><span>⌁</span> BASED IN MAGNOLIA, TEXAS <i /> BUILDING FOR THE REAL WORLD</div>
           </div>
@@ -118,10 +118,10 @@ function App() {
           <div className="section-heading"><div><h2>Stuff I’ve <span>worked on.</span></h2><p>A mix of projects from my day job, engineering work, and beyond. I like getting into the details, whatever the problem.</p></div><span className="section-index">A LITTLE OF EVERYTHING</span></div>
 
           <article className="game-card business-card">
-            <div className="game-copy"><div className="project-type"><span>✦</span> ONE OF THE BIG ONES <i /> FULL-STACK / ERP</div><h3>Business administration<br />platform<span>.</span></h3><p>I built a React and TypeScript site that talks directly to the ERP through UniObjects. Teams can look up orders, manifests, and invoices, create purchase orders, use dashboards, and manage who has access to what.</p><div className="tags"><span>React</span><span>TypeScript</span><span>UniObjects</span><span>ERP</span></div></div>
+            <div className="game-copy"><div className="project-type"><span>✦</span> ONE OF THE BIG ONES <i /> FULL-STACK / ERP</div><h3>Business administration<br />platform<span>.</span></h3><p>I built a React and TypeScript site with a C#/.NET backend and Entity Framework, connected to the ERP through UniObjects. Teams can look up orders, manifests, and invoices, create purchase orders, use dashboards, and manage who has access to what.</p><div className="tags"><span>React</span><span>TypeScript</span><span>C# / .NET</span><span>Entity Framework</span><span>UniObjects</span><span>ERP</span></div></div>
             <div className="business-visual" aria-label="The platform connects business users, applications, and ERP systems">
               <div className="business-visual-heading"><span>CONNECTED OPERATIONS</span><span>FULL-STACK ↗</span></div>
-              <div className="business-flow"><div><span>01</span><strong>Business teams</strong><small>Purchasing · Orders · Reporting</small></div><b>↓</b><div><span>02</span><strong>Web applications</strong><small>React · TypeScript · Access control</small></div><b>↓</b><div><span>03</span><strong>ERP &amp; integrations</strong><small>UniObjects · UniBasic · Data</small></div></div>
+              <div className="business-flow"><div><span>01</span><strong>Business teams</strong><small>Purchasing · Orders · Reporting</small></div><b>↓</b><div><span>02</span><strong>Full-stack application</strong><small>React · C#/.NET · Entity Framework</small></div><b>↓</b><div><span>03</span><strong>ERP &amp; integrations</strong><small>UniObjects · UniBasic · Data</small></div></div>
               <div className="business-visual-footer">ONE CONNECTED WORKFLOW <span>●</span></div>
             </div>
           </article>
@@ -135,7 +135,7 @@ function App() {
           </article>
         </section>
 
-        <section className="about-section" id="about"><div className="container"><SectionLabel number="02">A LITTLE ABOUT ME</SectionLabel><div className="about-layout"><div><h2>A little engineering.<br /><span>A lot of code.</span></h2><div className="about-decoration" aria-hidden="true"><span>DR</span><small>ALWAYS BUILDING<br />ALWAYS LEARNING</small><b>✳</b></div></div><div className="about-copy"><p className="about-intro">I like figuring out how things work—and finding ways to make them work better.</p><p>I’m a full-stack developer with a background in engineering. At MI Windows & Doors, I’ve worked on everything from purchasing and production to inventory and reporting, connecting the apps people use to the ERP and the data behind it all.</p><p>Before that, I worked in mechanical design and built engineering tools at Zahroof Valves. That mix has given me a good feel for both the technical side and the day-to-day work the software is there to support.</p><div className="experience"><div><span>2022 — PRESENT</span><div><strong>Full-stack Developer</strong><small>MI Windows & Doors</small></div></div><div><span>2014 — 2022</span><div><strong>Engineer Associate / Software Developer</strong><small>Zahroof Valves, Inc.</small></div></div></div></div></div></div></section>
+        <section className="about-section" id="about"><div className="container"><SectionLabel number="02">A LITTLE ABOUT ME</SectionLabel><div className="about-layout"><div><h2>A little engineering.<br /><span>A lot of code.</span></h2><div className="about-decoration" aria-hidden="true"><span>DR</span><small>ALWAYS BUILDING<br />ALWAYS LEARNING</small><b>✳</b></div></div><div className="about-copy"><p className="about-intro">I like figuring out how things work—and finding ways to make them work better.</p><p>I’m a full-stack developer with a background in engineering. At MI Windows & Doors, I’ve worked on everything from purchasing and production to inventory and reporting, connecting the apps people use to the ERP and the data behind it all. Most of my projects use .NET backends.</p><p>Before that, I worked in mechanical design and built engineering tools at Zahroof Valves. That mix has given me a good feel for both the technical side and the day-to-day work the software is there to support.</p><div className="experience"><div><span>2022 — PRESENT</span><div><strong>Full-stack Developer</strong><small>MI Windows & Doors</small></div></div><div><span>2014 — 2022</span><div><strong>Engineer Associate / Software Developer</strong><small>Zahroof Valves, Inc.</small></div></div></div></div></div></div></section>
 
         <section className="container skills-section"><SectionLabel number="03">THE TOOLKIT</SectionLabel><div className="skills-layout"><div><h2>Tools of <span>the trade.</span></h2><p>A mix of technologies I use to bring ideas and systems together.</p></div><div className="skills-list">{skills.map((skill) => <span key={skill}><i />{skill}</span>)}</div></div></section>
 
